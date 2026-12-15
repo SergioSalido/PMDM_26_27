@@ -37,7 +37,8 @@ BitmapFactory lee primero las dimensiones y luego decodifica con inSampleSize pa
 - Se seleccionó una imagen y se mostró con dimensiones de 268 × 598 px.
 - Se observaron los cambios de brillo (-81), contraste (1,91), rotación y escala de grises.
 - Se ejecutó la comparativa de los nueve ajustes de formato y calidad. En esta prueba WebP obtuvo los tamaños más bajos y JPEG los tiempos más cortos; PNG mantuvo el mismo tamaño.
-- Pendiente: probar con una foto de más de 1080 px, verificar inSampleSize en Logcat y confirmar el guardado real en Pictures/UD3.
+- Se pulsó Guardar JPEG en galería y se observó el aviso «Guardada en Pictures/UD3».
+- Pendiente: abrir el archivo exportado en la galería para verificarlo de forma independiente, y probar con una foto de más de 1080 px y comprobar inSampleSize en Logcat.
 
 ## Captura de pantalla
 
@@ -46,3 +47,5 @@ Recorte en alto contraste de una captura real del editor:
 ![Imagen editada](captura.png)
 
 ![Mediciones reales de formatos (recorte en alto contraste)](comparativa.png)
+
+![Confirmación de guardado (recorte en escala de grises)](guardado.png)
