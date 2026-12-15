@@ -3,7 +3,7 @@
 **Alumno:** Sergio Salido García  
 **Curso:** 2.º DAM
 
-## Niveles implementados en el código (pendientes de comprobar en el emulador)
+## Niveles implementados en el código
 
 - Nivel 1: selector del sistema, carga reducida e interruptor de grises.
 - Nivel 2: brillo, contraste y rotación de 90 grados.
@@ -11,7 +11,7 @@
 
 ## Tabla de tamaños y tiempos
 
-Pulsa Comparar JPEG, PNG y WebP y copia los valores reales. No se han inventado mediciones.
+Las mediciones de la aplicación todavía no se han obtenido. No se han inventado valores.
 
 | Formato | Calidad | Tamaño (KB) | Tiempo (ms) |
 |---|---:|---:|---:|
@@ -31,10 +31,15 @@ PNG ignora el parámetro calidad porque utiliza compresión sin pérdida. Para u
 
 BitmapFactory lee primero las dimensiones y luego decodifica con inSampleSize para consumir menos memoria. Se asegura un lado mayor inferior a 1080 píxeles. ColorMatrix modifica colores, brillo y contraste; Matrix rota el bitmap. MediaStore guarda la foto editada en la galería. El filtro de Logcat es `E5_IMAGEN`.
 
-## Pruebas pendientes
+## Pruebas realizadas el 15/12/2026 (proyecto local)
 
-Selecciona una foto grande, comprueba tamaño e inSampleSize en Logcat, mueve las barras y gira. Compara los formatos, copia las mediciones y guarda. Abre la galería y comprueba la foto.
+- Compilación y ejecución en el emulador.
+- Se seleccionó una imagen y se mostró con dimensiones de 268 × 598 px.
+- Se observaron los cambios de brillo (-81), contraste (1,91), rotación y escala de grises.
+- Pendiente: probar con una foto de más de 1080 px, verificar inSampleSize en Logcat, ejecutar la comparación de formatos y confirmar el guardado real en Pictures/UD3.
 
 ## Captura de pantalla
 
-Pendiente de añadir una captura real de la ejecución: guardar como `captura.png` y añadir `![Captura](captura.png)`.
+Recorte en alto contraste de una captura real del editor:
+
+![Imagen editada](captura.png)

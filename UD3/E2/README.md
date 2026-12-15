@@ -3,7 +3,7 @@
 **Alumno:** Sergio Salido García  
 **Curso:** 2.º DAM
 
-## Niveles implementados en el código (pendientes de comprobar en el emulador)
+## Niveles implementados en el código
 
 - Nivel 1: SeekBar con posición, duración y salto manual.
 - Nivel 2: tres pistas en lista circular con anterior, siguiente y avance automático.
@@ -19,10 +19,16 @@ Fuente: https://developer.android.com/reference/android/media/MediaPlayer.OnErro
 
 Un Handler actualiza el tiempo cada 250 ms. seekTo mueve la posición. El operador módulo permite volver al principio o al final de la lista. onPrepared prepara la reproducción, onCompletion avanza y onSaveInstanceState conserva índice y posición. ObjectAnimator mueve el disco solo mientras suena. Las tres pistas WAV de 20 segundos contienen tonos generados; pista_rota.mp3 es un archivo inválido intencionadamente.
 
-## Pruebas pendientes
+## Pruebas realizadas el 15/12/2026 (proyecto local)
 
-Reproduce la pista 1, arrastra la barra, cambia de pista y espera a que acabe. Pulsa Probar pista dañada: debe avisar y continuar. Gira la pantalla y revisa que conserva la pista.
+- Compilación y ejecución correctas en el emulador.
+- Se observó el progreso de la pista 1 (0:03 / 0:20) y el cambio a pista 2 (0:04 / 0:20).
+- Se observó el giro del disco mientras avanzaba el cronómetro.
+- Al probar la pista dañada, apareció el aviso «No se puede reproducir pista_rota.mp3. Se salta la pista» y la aplicación continuó con una pista válida.
+- Pendiente de confirmar: salto manual, avance automático al terminar, conservación exacta de pista y posición al girar la pantalla y comprobación auditiva.
 
 ## Captura de pantalla
 
-Pendiente de añadir una captura real de la ejecución: guardar como `captura.png` y añadir `![Captura](captura.png)`.
+Recorte en alto contraste de una captura real del aviso de pista dañada:
+
+![Pista dañada y continuación de la reproducción](captura.png)
