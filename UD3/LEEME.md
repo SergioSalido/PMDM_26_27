@@ -10,7 +10,7 @@ Cada carpeta E1–E5 contiene un proyecto Android Studio independiente. Abrir la
 | [E2 · Lista](E2/) | Progreso, cambio de pista y pista dañada comprobados; sonido y otras pruebas pendientes |
 | [E3 · Vídeo](E3/) | Vídeos local y remoto y secuencia Logcat comprobados |
 | [E4 · Grabadora](E4/) | Probado parcialmente en emulador; sin micrófono para verificar sonido |
-| [E5 · Editor](E5/) | Filtros y rotación comprobados; comparativa, exportación e inSampleSize pendientes |
+| [E5 · Editor](E5/) | Filtros, rotación y comparativa comprobados; exportación e inSampleSize pendientes |
 
 No se incluyen archivos locales del IDE, binarios de compilación ni credenciales. Las mediciones y las capturas que faltan deben obtenerse ejecutando las aplicaciones. Los proyectos E1, E2 y E3 incluyen archivos multimedia de prueba generados.
 
